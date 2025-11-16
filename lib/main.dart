@@ -2,11 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import './widgets/pages/home.dart';
 import './widgets/pages/settings.dart';
+import './widgets/pages/profile.dart';
 
 final _router = GoRouter(
   routes: [
     GoRoute(path: '/', builder: (context, state) => Home()),
-    GoRoute(path: '/settings', builder: (context, state) => Home()),
+    GoRoute(path: '/settings', builder: (context, state) => Settings()),
+    GoRoute(path: '/profile', builder: (context, state) => Profile()),
   ],
 );
 

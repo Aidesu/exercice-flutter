@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../components/drawer.dart';
 import '../layouts/bottomBar.dart';
 
 class Home extends StatelessWidget {
@@ -11,10 +12,11 @@ class Home extends StatelessWidget {
       backgroundColor: Colors.black,
       appBar: AppBar(
         title: Text("MyApp", style: TextStyle(color: Colors.white)),
+        iconTheme: IconThemeData(color: Colors.white),
         backgroundColor: Colors.black,
         centerTitle: true,
       ),
-      drawer: Drawer(),
+      drawer: MyDrawer(),
       body: Container(
         color: Colors.black,
         child: Center(

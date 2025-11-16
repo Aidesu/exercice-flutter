@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../components/drawer.dart';
 import '../components/card_1.dart';
 import '../layouts/bottomBar.dart';
 
@@ -10,11 +11,12 @@ class Settings extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.black,
       appBar: AppBar(
-        title: Text("Settings", style: TextStyle(color: Colors.white)),
+        title: Text("カートカテゴリ", style: TextStyle(color: Colors.white)),
+        iconTheme: IconThemeData(color: Colors.white),
         backgroundColor: Colors.black,
         centerTitle: true,
       ),
-      drawer: Drawer(),
+      drawer: MyDrawer(),
       body: Center(
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
@@ -22,7 +24,63 @@ class Settings extends StatelessWidget {
             Expanded(
               flex: 2,
               child: Column(
-                children: [Expanded(child: Container(color: Colors.purple))],
+                children: [
+                  Expanded(
+                    child: Container(
+                      width: double.infinity,
+                      color: Colors.purple,
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Text(
+                            "す",
+                            style: TextStyle(
+                              fontSize: 75,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          Text(
+                            "べ",
+                            style: TextStyle(
+                              fontSize: 75,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          Text(
+                            "て",
+                            style: TextStyle(
+                              fontSize: 75,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          SizedBox(height: 35),
+                          Text(
+                            "ー",
+                            style: TextStyle(
+                              fontSize: 75,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          SizedBox(height: 35),
+                          Text(
+                            "全",
+                            style: TextStyle(
+                              fontSize: 75,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          Text(
+                            "て",
+                            style: TextStyle(
+                              fontSize: 75,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ],
               ),
             ),
 

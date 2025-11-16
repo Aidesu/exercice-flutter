@@ -20,7 +20,7 @@ class Card1 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: 265,
+      height: 260,
       color: color,
       child: Center(
         child: Column(
@@ -37,9 +37,3 @@ class Card1 extends StatelessWidget {
     );
   }
 }
-
-
-//todo - color
-//todo - img
-//todo - flex
-//todo -
