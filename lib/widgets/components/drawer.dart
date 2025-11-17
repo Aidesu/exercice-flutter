@@ -42,9 +42,10 @@ class MyDrawer extends StatelessWidget {
                 iconColor: Colors.white70,
               ),
               ListTile(
-                title: Text("道具", style: TextStyle(color: Colors.white70)),
+                title: Text("道具", style: TextStyle(color: Colors.white)),
                 leading: Icon(Icons.build),
-                iconColor: Colors.white70,
+                iconColor: Colors.white,
+                onTap: () => context.go('/counter'),
               ),
               ListTile(
                 title: Text("レアアイテム", style: TextStyle(color: Colors.white70)),

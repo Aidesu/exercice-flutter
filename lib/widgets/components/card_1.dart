@@ -20,17 +20,13 @@ class Card1 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: 260,
+      height: 200,
       color: color,
       child: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Image.asset('assets/images/${perso[img]}.png', width: 100),
-            Text(
-              '${perso[img]}',
-              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14),
-            ),
           ],
         ),
       ),

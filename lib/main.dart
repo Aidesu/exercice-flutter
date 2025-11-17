@@ -3,12 +3,16 @@ import 'package:go_router/go_router.dart';
 import './widgets/pages/home.dart';
 import './widgets/pages/settings.dart';
 import './widgets/pages/profile.dart';
+import './widgets/pages/cards.dart';
+import './widgets/pages/counterTeams.dart';
 
 final _router = GoRouter(
   routes: [
     GoRoute(path: '/', builder: (context, state) => Home()),
     GoRoute(path: '/settings', builder: (context, state) => Settings()),
     GoRoute(path: '/profile', builder: (context, state) => Profile()),
+    GoRoute(path: '/cards', builder: (context, state) => Cards()),
+    GoRoute(path: '/counter', builder: (context, state) => CounterTeams()),
   ],
 );
 

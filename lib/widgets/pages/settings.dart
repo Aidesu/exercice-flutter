@@ -11,7 +11,7 @@ class Settings extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.black,
       appBar: AppBar(
-        title: Text("カートカテゴリ", style: TextStyle(color: Colors.white)),
+        title: Text("カードカテゴリ", style: TextStyle(color: Colors.white)),
         iconTheme: IconThemeData(color: Colors.white),
         backgroundColor: Colors.black,
         centerTitle: true,
@@ -22,7 +22,7 @@ class Settings extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Expanded(
-              flex: 2,
+              flex: 3,
               child: Column(
                 children: [
                   Expanded(
@@ -35,21 +35,21 @@ class Settings extends StatelessWidget {
                           Text(
                             "す",
                             style: TextStyle(
-                              fontSize: 75,
+                              fontSize: 55,
                               fontWeight: FontWeight.bold,
                             ),
                           ),
                           Text(
                             "べ",
                             style: TextStyle(
-                              fontSize: 75,
+                              fontSize: 55,
                               fontWeight: FontWeight.bold,
                             ),
                           ),
                           Text(
                             "て",
                             style: TextStyle(
-                              fontSize: 75,
+                              fontSize: 55,
                               fontWeight: FontWeight.bold,
                             ),
                           ),
@@ -57,7 +57,7 @@ class Settings extends StatelessWidget {
                           Text(
                             "ー",
                             style: TextStyle(
-                              fontSize: 75,
+                              fontSize: 55,
                               fontWeight: FontWeight.bold,
                             ),
                           ),
@@ -65,14 +65,14 @@ class Settings extends StatelessWidget {
                           Text(
                             "全",
                             style: TextStyle(
-                              fontSize: 75,
+                              fontSize: 55,
                               fontWeight: FontWeight.bold,
                             ),
                           ),
                           Text(
                             "て",
                             style: TextStyle(
-                              fontSize: 75,
+                              fontSize: 55,
                               fontWeight: FontWeight.bold,
                             ),
                           ),
@@ -85,7 +85,7 @@ class Settings extends StatelessWidget {
             ),
 
             Expanded(
-              flex: 5,
+              flex: 7,
               child: Column(
                 children: [
                   Row(

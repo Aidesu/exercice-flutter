@@ -12,22 +12,22 @@ class BottomBar extends StatelessWidget {
       unselectedItemColor: Colors.grey,
       type: BottomNavigationBarType.fixed,
       items: [
-        BottomNavigationBarItem(icon: Icon(Icons.home, size: 38), label: "ホーム"),
+        BottomNavigationBarItem(icon: Icon(Icons.home, size: 35), label: "ホーム"),
 
         BottomNavigationBarItem(
-          icon: Icon(Icons.inventory, size: 38),
+          icon: Icon(Icons.inventory, size: 35),
           label: "インベントル",
         ),
         BottomNavigationBarItem(
-          icon: Icon(Icons.view_carousel_rounded, size: 38),
+          icon: Icon(Icons.view_carousel_rounded, size: 35),
           label: "カード",
         ),
         BottomNavigationBarItem(
-          icon: Icon(Icons.settings, size: 38),
+          icon: Icon(Icons.settings, size: 35),
           label: "設定",
         ),
         BottomNavigationBarItem(
-          icon: Icon(Icons.account_circle, size: 38),
+          icon: Icon(Icons.account_circle, size: 35),
           label: "アカウント",
         ),
       ],

@@ -1,17 +1,24 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import '../components/drawer.dart';
 import '../layouts/bottomBar.dart';
 
-class Home extends StatelessWidget {
-  final double cash = 0.000041385;
+class Home extends StatefulWidget {
   const Home({super.key});
+
+  @override
+  State<Home> createState() => _HomeState();
+}
+
+class _HomeState extends State<Home> {
+  final double cash = 0.000041385;
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.black,
       appBar: AppBar(
-        title: Text("MyApp", style: TextStyle(color: Colors.white)),
+        title: Text("ホーム", style: TextStyle(color: Colors.white)),
         iconTheme: IconThemeData(color: Colors.white),
         backgroundColor: Colors.black,
         centerTitle: true,
@@ -52,23 +59,34 @@ class Home extends StatelessWidget {
                   Expanded(
                     child: Container(
                       color: const Color.fromARGB(255, 117, 33, 243),
-                      height: 200,
+                      height: 150,
                       margin: EdgeInsets.all(3),
-                      child: Icon(Icons.currency_bitcoin, size: 100),
+                      child: ElevatedButton(
+                        onPressed: () {
+                          context.go('/cards');
+                        },
+                        child: Text("feur"),
+                      ),
                     ),
                   ),
                   Expanded(
-                    child: Container(
-                      color: const Color.fromARGB(255, 220, 207, 20),
-                      height: 200,
-                      margin: EdgeInsets.all(3),
-                      child: Icon(Icons.currency_yen, size: 100),
+                    child: GestureDetector(
+                      onDoubleTap: () {
+                        context.go('/settings');
+                      },
+
+                      child: Container(
+                        color: const Color.fromARGB(255, 220, 207, 20),
+                        height: 150,
+                        margin: EdgeInsets.all(3),
+                        child: Icon(Icons.currency_bitcoin, size: 100),
+                      ),
                     ),
                   ),
                   Expanded(
                     child: Container(
                       color: const Color.fromARGB(255, 220, 73, 188),
-                      height: 200,
+                      height: 150,
                       margin: EdgeInsets.all(3),
                       child: Icon(Icons.currency_rupee, size: 100),
                     ),
@@ -102,11 +120,14 @@ class Home extends StatelessWidget {
                   ),
                   Expanded(
                     flex: 1,
-                    child: Container(
-                      color: const Color.fromARGB(255, 178, 42, 42),
-                      height: 200,
-                      margin: EdgeInsets.all(3),
-                      child: Icon(Icons.currency_exchange, size: 100),
+                    child: GestureDetector(
+                      onDoubleTap: () {},
+                      child: Container(
+                        color: const Color.fromARGB(255, 178, 42, 42),
+                        height: 200,
+                        margin: EdgeInsets.all(3),
+                        child: Icon(Icons.currency_exchange, size: 100),
+                      ),
                     ),
                   ),
                 ],
