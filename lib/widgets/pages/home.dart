@@ -1,3 +1,4 @@
+import 'package:exercice_flutter/models/playersData.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../components/drawer.dart';
@@ -11,8 +12,6 @@ class Home extends StatefulWidget {
 }
 
 class _HomeState extends State<Home> {
-  final double cash = 0.000041385;
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -79,7 +78,10 @@ class _HomeState extends State<Home> {
                         color: const Color.fromARGB(255, 220, 207, 20),
                         height: 150,
                         margin: EdgeInsets.all(3),
-                        child: Icon(Icons.currency_bitcoin, size: 100),
+                        child: ElevatedButton(
+                          onPressed: () => print("Bouh"),
+                          child: Icon(Icons.people),
+                        ),
                       ),
                     ),
                   ),
@@ -107,7 +109,7 @@ class _HomeState extends State<Home> {
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
                           Text(
-                            '${cash} ',
+                            'feur',
                             style: TextStyle(
                               fontSize: 30,
                               fontWeight: FontWeight.bold,

@@ -46,7 +46,6 @@ class _CounterTeamsState extends State<CounterTeams> {
                           child: Center(
                             child: Text(
                               scoreA.toString(),
-
                               style: TextStyle(
                                 fontSize: scoreA < 100 ? 150 : 100,
                               ),

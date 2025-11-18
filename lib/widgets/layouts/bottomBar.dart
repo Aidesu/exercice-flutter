@@ -12,19 +12,31 @@ class BottomBar extends StatelessWidget {
       unselectedItemColor: Colors.grey,
       type: BottomNavigationBarType.fixed,
       items: [
-        BottomNavigationBarItem(icon: Icon(Icons.home, size: 35), label: "ホーム"),
+        BottomNavigationBarItem(
+          icon: IconButton(
+            onPressed: () => context.go('/'),
+            icon: Icon(Icons.home_filled, size: 35),
+          ),
+          label: 'ホーム',
+        ),
 
         BottomNavigationBarItem(
           icon: Icon(Icons.inventory, size: 35),
           label: "インベントル",
         ),
         BottomNavigationBarItem(
-          icon: Icon(Icons.view_carousel_rounded, size: 35),
-          label: "カード",
+          icon: IconButton(
+            onPressed: () => context.go('/counter'),
+            icon: Icon(Icons.scoreboard_outlined, size: 35),
+          ),
+          label: 'カウンター',
         ),
         BottomNavigationBarItem(
-          icon: Icon(Icons.settings, size: 35),
-          label: "設定",
+          icon: IconButton(
+            onPressed: () => context.go('/players'),
+            icon: Icon(Icons.view_carousel_rounded, size: 35),
+          ),
+          label: "プレイアー",
         ),
         BottomNavigationBarItem(
           icon: Icon(Icons.account_circle, size: 35),

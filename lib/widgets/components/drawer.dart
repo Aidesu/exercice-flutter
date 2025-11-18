@@ -96,9 +96,10 @@ class MyDrawer extends StatelessWidget {
                 iconColor: Colors.white70,
               ),
               ListTile(
-                title: Text("シリーズ別", style: TextStyle(color: Colors.white70)),
+                title: Text("シリーズ別", style: TextStyle(color: Colors.white)),
                 leading: Icon(Icons.apps),
-                iconColor: Colors.white70,
+                iconColor: Colors.white,
+                onTap: () => context.go('/players'),
               ),
               ListTile(
                 title: Text("カードを追加", style: TextStyle(color: Colors.white)),

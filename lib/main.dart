@@ -1,3 +1,4 @@
+import 'package:exercice_flutter/widgets/pages/players.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import './widgets/pages/home.dart';
@@ -13,6 +14,7 @@ final _router = GoRouter(
     GoRoute(path: '/profile', builder: (context, state) => Profile()),
     GoRoute(path: '/cards', builder: (context, state) => Cards()),
     GoRoute(path: '/counter', builder: (context, state) => CounterTeams()),
+    GoRoute(path: '/players', builder: (context, state) => Players()),
   ],
 );
 

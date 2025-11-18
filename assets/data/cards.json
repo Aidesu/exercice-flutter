@@ -1,0 +1,62 @@
+{
+    "cards": [
+        {
+            "id": "1",
+            "name": "Hello Kitty",
+            "universe": "Sanrio",
+            "rarity": "Commun",
+            "points_gain": 3,
+            "passive": "Augmente de 1 les points des cartes alliées ce tour.",
+            "image": "kuromi"
+        },
+        {
+            "id": "2",
+            "name": "Cinnamoroll",
+            "universe": "Sanrio",
+            "rarity": "Rare",
+            "points_gain": 5,
+            "passive": "Diminue de 1 les points d'une carte ennemie ce tour.",
+            "image": "kuromi"
+        },
+        {
+            "id": "3",
+            "name": "Kuromi",
+            "universe": "Sanrio",
+            "rarity": "Épique",
+            "points_gain": 7,
+            "passive": "Si elle marque en premier, +2 points supplémentaires."
+        },
+        {
+            "id": "4",
+            "name": "Draco",
+            "universe": "Pokémon",
+            "rarity": "Rare",
+            "points_gain": 6,
+            "passive": "Inflige +1 point si l'adversaire est de type magique."
+        },
+        {
+            "id": "5",
+            "name": "Mysdibule",
+            "universe": "Pokémon",
+            "rarity": "Épique",
+            "points_gain": 8,
+            "passive": "Ignore 1 point de défense de l'ennemi."
+        },
+        {
+            "id": "6",
+            "name": "Magicarpe Shiny",
+            "universe": "Pokémon",
+            "rarity": "Mythique",
+            "points_gain": 12,
+            "passive": "Double les points si ton équipe gagne ce tour."
+        },
+        {
+            "id": "7",
+            "name": "Rondoudou",
+            "universe": "Pokémon",
+            "rarity": "Commun",
+            "points_gain": 4,
+            "passive": "Endort une carte ennemie : elle rapporte 0 point ce tour."
+        }
+    ]
+}
