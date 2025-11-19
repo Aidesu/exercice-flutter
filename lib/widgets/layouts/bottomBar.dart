@@ -37,13 +37,16 @@ class BottomBar extends StatelessWidget {
         BottomNavigationBarItem(
           icon: IconButton(
             onPressed: () => context.go('/players'),
-            icon: Icon(Icons.view_carousel_rounded, size: 35),
+            icon: Icon(Icons.people, size: 35),
           ),
           label: "プレイアー",
         ),
         BottomNavigationBarItem(
-          icon: Icon(Icons.account_circle, size: 35),
-          label: "アカウント",
+          icon: IconButton(
+            onPressed: () => context.go('/cards'),
+            icon: Icon(Icons.view_carousel, size: 35),
+          ),
+          label: "カード",
         ),
       ],
     );

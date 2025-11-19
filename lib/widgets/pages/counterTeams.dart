@@ -17,9 +17,9 @@ class _CounterTeamsState extends State<CounterTeams> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("ホーム", style: TextStyle(color: Colors.black)),
-        iconTheme: IconThemeData(color: Colors.black),
-        backgroundColor: Colors.orangeAccent,
+        title: Text("ホーム", style: TextStyle(color: Colors.white)),
+        iconTheme: IconThemeData(color: Colors.white),
+        backgroundColor: Colors.black,
         centerTitle: true,
       ),
       drawer: MyDrawer(),

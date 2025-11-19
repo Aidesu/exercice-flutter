@@ -2,7 +2,6 @@ import 'package:exercice_flutter/widgets/components/card/card_text_column.dart';
 import 'package:flutter/material.dart';
 import '../components/drawer.dart';
 import '../layouts/bottomBar.dart';
-import '../../models/cards.dart';
 
 class Cards extends StatelessWidget {
   final List cards = [

@@ -16,6 +16,7 @@ class PlayersData {
   final String? teamFullName;
   final String? teamDivision;
   final String? teamConference;
+  final String? teamAbv;
 
   PlayersData({
     required this.id,
@@ -30,6 +31,7 @@ class PlayersData {
     this.teamFullName,
     this.teamDivision,
     this.teamConference,
+    this.teamAbv,
   });
 
   static getPlayers() async {
@@ -44,10 +46,8 @@ class PlayersData {
     final response = await http.get(endpoint, headers: {'Authorization': key});
     if (response.statusCode == 200) {
       final data = jsonDecode(response.body);
-      print(jsonDecode(response.body));
-
-      final products = data['data'];
-      for (var element in products) {
+      final players = data['data'];
+      for (var element in players) {
         final player = PlayersData(
           id: element['id'],
           firstName: element['first_name'],
@@ -61,9 +61,12 @@ class PlayersData {
           teamFullName: element['team']['full_name'],
           teamDivision: element['team']['division'],
           teamConference: element['team']['conference'],
+          teamAbv: element['team']['ABV'],
         );
         PlayersData.players.add(player);
       }
+    } else {
+      return ('error : ${response.body}');
     }
   }
 }
