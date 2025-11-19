@@ -6,6 +6,7 @@ import './widgets/pages/settings.dart';
 import './widgets/pages/profile.dart';
 import './widgets/pages/cards.dart';
 import './widgets/pages/counterTeams.dart';
+import './widgets/pages/Teams.dart';
 
 final _router = GoRouter(
   routes: [
@@ -15,6 +16,7 @@ final _router = GoRouter(
     GoRoute(path: '/cards', builder: (context, state) => Cards()),
     GoRoute(path: '/counter', builder: (context, state) => CounterTeams()),
     GoRoute(path: '/players', builder: (context, state) => Players()),
+    GoRoute(path: '/teams', builder: (context, state) => Teams()),
   ],
 );
 

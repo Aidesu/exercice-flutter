@@ -21,8 +21,11 @@ class BottomBar extends StatelessWidget {
         ),
 
         BottomNavigationBarItem(
-          icon: Icon(Icons.inventory, size: 35),
-          label: "インベントル",
+          icon: IconButton(
+            onPressed: () => context.go('/teams'),
+            icon: Icon(Icons.sports_basketball, size: 35),
+          ),
+          label: "チーム",
         ),
         BottomNavigationBarItem(
           icon: IconButton(
